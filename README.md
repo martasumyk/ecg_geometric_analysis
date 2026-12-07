@@ -1,2 +1,2 @@
-# eeg_geometric_analysis
-LA course final project
+# Geometric Analysis of Cardiac Diseases: Dimensionality Reduction of ECG Signals
+
