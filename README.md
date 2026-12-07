@@ -110,7 +110,7 @@ Coefficient selection and downstream classification may add computational costs.
 
 ```text
 .
-├── prototype_seeded.ipynb   # RSVD, PCA, DWT, inverse DWT, synthetic ECG demo
+├── prototype.ipynb   # RSVD, PCA, DWT, inverse DWT, synthetic ECG demo
 └── README.md             # Project documentation
 ```
 
