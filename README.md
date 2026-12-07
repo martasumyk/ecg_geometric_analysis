@@ -127,33 +127,23 @@ python -m pip install numpy pandas plotly jupyter nbconvert
 Launch the notebook:
 
 ```bash
-jupyter notebook "prototype_seed.ipynb"
+jupyter notebook "prototype.ipynb"
 ```
 
 Alternatively, upload the notebook to Google Colab and execute its cells in order. The current notebook uses synthetic data and does not require downloading PTB-XL. The randomized SVD example creates a large dense matrix; reduce its dimensions if memory or runtime is limited.
 
 ## Reproducing the Figure
 
-The notebook `prototype_seed.ipynb` reproduces the synthetic ECG **original vs. reconstructed signal** figure. Run all cells in order, or execute the notebook from the repository root:
+The notebook `prototype.ipynb` reproduces the synthetic ECG **original vs. reconstructed signal** figure. Run all cells in order, or execute the notebook from the repository root:
 
 ```bash
-jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=1800 --output prototype.executed.ipynb "prototype_seed.ipynb"
+jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=1800 --output prototype.executed.ipynb "prototype.ipynb"
 ```
 
 Open `prototype.executed.ipynb` in Jupyter to inspect the figure. The final code cell creates the Plotly visualization. The demonstration uses a 1,024-sample synthetic ECG, Daubechies-2 wavelets, four decomposition levels, and a soft threshold of 0.2.
 
 The supplied interim report does not yet contain an experimental figure; this command reproduces the figure currently implemented in the prototype. The final report's PTB-XL figures will require the corresponding experiment code once implemented.
 
-### Random seeds and reproducibility
-
-The synthetic ECG noise and randomized SVD use `np.random.default_rng(0)` (or `seed=0`). The original uploaded prototype generated its synthetic matrix with the unseed global NumPy RNG. The accompanying `prototype_seed.ipynb` corrects this by using:
-
-```python
-rng = np.random.default_rng(seed=0)
-A = rng.random(size=(21000, 2500))
-```
-
-Keep the seed and all experiment parameters unchanged when reproducing results. Minor floating-point differences may occur across platforms and numerical library versions. Dependency versions are not pinned in the supplied prototype.
 
 ### Downloading the dataset
 
