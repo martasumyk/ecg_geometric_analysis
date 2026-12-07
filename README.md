@@ -156,11 +156,10 @@ The current demonstration needs no external data. For the planned real-data expe
 - [x] Implement centered PCA decomposition.
 - [x] Implement Daubechies filters (`db1`–`db4`).
 - [x] Implement multilevel DWT and inverse DWT.
-- [x] Demonstrate soft-thresholding reconstruction on a synthetic ECG-like signal.
 - [ ] Integrate PTB-XL and patient-disjoint evaluation.
+- [ ] Extract complexes from ECG signals
 - [ ] Complete PCA projection and reconstruction on real ECG data.
-- [ ] Implement matched-budget wavelet coefficient selection.
-- [ ] Adapt wavelet decomposition to 1,000-sample leads (the current implementation requires even lengths at each decomposition step).
+- [ ] Adapt wavelet decomposition to extracted ECG signals.
 - [ ] Evaluate diagnostic classification, reconstruction error, runtime and peak memory.
 - [ ] Analyze low-dimensional ECG geometry and compare methods.
 
